@@ -59,9 +59,6 @@ The [Releases](https://github.com/unpins/bzip2/releases) page has standalone bin
   Dropped: the `bzdiff`/`bzgrep`/`bzmore` `/bin/sh` wrappers (they need an
   external shell + diff/grep/more), and their man pages are curated out so only
   the four shipped applets' pages are embedded.
-- **Windows** targets the mingw-w64 runtime (not Cosmopolitan): bzip2.c has
-  first-class `_WIN32` support (`BZ_LCCWIN32` → `setmode`/`O_BINARY`), so it
-  builds with no Windows-specific work of ours.
 - **Tests:** upstream's round-trip check runs during the build (the three
   sample files compressed at `-1`/`-2`/`-3` and decompressed, each compared with
   the reference copies in the tarball) on the Linux and macOS targets the build
