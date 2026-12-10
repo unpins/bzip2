@@ -43,6 +43,7 @@
       # not a real flag — bzip2 would read it as "compress stdin to stdout".
       smoke = [ "--help" ];
       smokePattern = "Version 1\\.0\\.8";
+      embedLicenses = true;
 
       # Every target self-folds bzip2 + bzip2recover from the captured
       # module.bc. bunzip2/bzcat are bzip2's own argv[0] self-dispatch, so they
