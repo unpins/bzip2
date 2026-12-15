@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.0.8-3] - 2026-12-15
+
 ### Added
 
 - The binary carries the licenses of everything it is built from, and the list
