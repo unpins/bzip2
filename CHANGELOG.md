@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Added
+
+- The binary carries the licenses of everything it is built from, and the list
+  of their source code: `unpin license bzip2` shows the licenses, and
+  `unpin source bzip2` downloads the sources and the patches applied to them.
+
 ## [1.0.8-2] - 2026-09-26
 
 ### Changed
